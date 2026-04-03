@@ -1,0 +1,43 @@
+{
+  "name": "react-push-dot-grid",
+  "version": "1.0.1",
+  "description": "A React canvas component that creates an interactive dot grid with push/pull mouse effects",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.esm.js",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "rollup -c"
+  },
+  "keywords": [
+    "react",
+    "canvas",
+    "dot-grid",
+    "interactive",
+    "animation",
+    "mouse-effect",
+    "push",
+    "pull"
+  ],
+  "author": "pravin",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.0",
+    "@babel/preset-env": "^7.24.0",
+    "@babel/preset-react": "^7.24.0",
+    "@rollup/plugin-babel": "^6.0.4",
+    "@rollup/plugin-commonjs": "^29.0.2",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "rollup": "^4.9.0",
+    "rollup-plugin-peer-deps-external": "^2.2.4"
+  },
+  "dependencies": {
+    "prop-types": "^15.8.1"
+  }
+}
